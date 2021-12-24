@@ -1,0 +1,15 @@
+body{
+    
+    transition: margin .5s ease;background-color: rgb(10, 131, 187);
+}
+.logo{
+    float: left;
+    width: 150px;
+    height: 100px;
+    box-sizing: border-box;
+    font-size: 40px;
+    margin: 25px 0 25px 0;
+    text-decoration: none;
+    color: white;
+    background-color: green;
+  }
